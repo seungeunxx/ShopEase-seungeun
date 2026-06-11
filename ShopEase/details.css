@@ -1,0 +1,91 @@
+
+/* 실제 너비 계산시 패딩도 포함해서 총 너비를 설정하려고함! */
+*{
+  box-sizing: border-box;
+}
+
+body,h1,h2,h3,ul{
+  padding: 0;
+  margin: 0;
+
+  text-align: center;
+}
+
+.max-container{
+  width: 1200px;
+
+  margin: 20px auto;
+}
+
+.details-section{
+  display: flex;
+}
+
+.details-section img{
+  width: 50%;
+}
+
+.details-contant{
+  width: 50%;
+
+  padding: 30px;
+  
+  text-align: left;
+}
+
+.details-contant select{
+  width: 50%;
+
+  padding: 11px 20px;
+}
+
+.details-contant input{
+  width: 30%;
+  padding: 10px 20px;
+  margin: 20px;
+}
+
+.details-contant button{
+  padding: 5px 20px;
+}
+
+/* 아래쪽 공간 확보위한 테스트 디자인 */
+.test{
+  height: 2000px;
+}
+
+.tab-menus{
+  /* 너비 넣지 않고 가로정렬 */
+  display: flex;
+}
+
+/* 버튼 디자인 */
+.tab-menus button{
+  /* 너비 설정을 따로 안해도 가로정렬이 1:1:1:1로 알아서 정렬 */
+  /* 남은 공간을 똑같이 나뉘어짐 */
+  flex: 1;
+
+  padding: 15px 20px;
+
+  /* 손가락모양 */
+  cursor: pointer;
+
+}
+
+/* 탭이 눌려진 디자인 */
+.active{
+  border-bottom: none;
+  background-color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+

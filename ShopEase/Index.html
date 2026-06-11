@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" 
+        content="쉽고 빠르게 쇼핑하는 ShopEase 쇼핑몰입니다">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="main.css">
+
+</head>
+<body>
+
+  <!-- 시멘틱 태그 -->
+  <!-- 헤더, 메인, 푸터 -->
+  <!-- 태그 이름만 봐도 무슨 역할인지 알 수 있음 -->
+
+  <div class="wrap">
+
+    <header class="header max-container">
+      <div class="nav">
+        <h1>ShopEase</h1>
+        <ul>
+          <li>Product</li>
+          <li>Services</li>
+          <li>Login</li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <!-- 메인배너 -->
+      <section class="main-banner">
+        <img src="../images/패트와매트.jpg" alt="패트와매트">
+      </section>
+
+      <!-- 상품들 -->
+      <section class="main-products" max-container>
+        <h2>실시간 인기 랭킹 순위</h2>
+        <p>가장 인기 있는 상품만 모아봤습니다</p>
+        <div class="cards">
+          <div class="card">
+            <img src="../images/데님재킷.png" alt=""
+                 onclick="상세페이지이동('데님재킷')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/베이지린넨셔츠.png" alt=""
+                 onclick="상세페이지이동('베이지린넨셔츠')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/베이직에코백.png" alt=""
+                 onclick="상세페이지이동('베이직에코백')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/스프라이트티셔츠.png" alt=""
+                 onclick="상세페이지이동('스프라이트티셔츠')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 상품들 -->
+      <section class="main-products" max-container>
+        <h2>실시간 인기 랭킹 순위</h2>
+        <p>가장 인기 있는 상품만 모아봤습니다</p>
+        <div class="cards">
+          <div class="card">
+            <img src="../images/연베이지니트가디건.png" alt=""
+                 onclick="상세페이지이동('연베이지니트가디건')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/차콜그레이와이드팬츠.png" alt=""
+                 onclick="상세페이지이동('차콜그레이와이드팬츠')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/트렌치코트.png" alt=""
+                 onclick="상세페이지이동('트렌치코트')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+          <div class="card">
+            <img src="../images/패턴롱원피스.png" alt=""
+                 onclick="상세페이지이동('패턴롱원피스')">
+            <button>담기</button>
+            <p>상품명</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="max-container footer">
+      ⓒ COMPANY.
+    </footer>
+
+  </div>
+  
+
+
+<script src="../details/main.js"></script>
+
+</body>
+</html>

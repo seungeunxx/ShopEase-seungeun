@@ -1,0 +1,74 @@
+<!-- details.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" 
+        content="쉽고 빠르게 쇼핑하는 ShopEase 쇼핑몰 상세페이지입니다.">
+  <title>details</title>
+
+  <link rel="stylesheet" href="../details/details.css">
+
+</head>
+<body>
+
+  <!-- 시멘틱태그 -->
+
+  <div class="wrap">
+
+    <header>
+      
+
+    </header>
+
+    <main>
+      <!-- 상품의 상세정보 영역 및 구역 -->
+      <section class="max-container">
+          <h2>Details</h2>
+          <hr>
+        <div id="상세페이지내용" class="details-section">
+          <img width="500px"
+               src="../images/데님재킷.png"
+               alt="데님재킷">
+          <div class="details-contant">
+              <h3>데님재킷</h3>
+              <p>데님재킷입니다</p>
+            <input type="number" value="1">
+            <select>
+              <option value="">S</option>
+              <option value="">M</option>
+              <option value="">L</option>
+              <option value="">XL</option>
+            </select>
+            <br>
+            <button>장바구니 담기</button>
+            <button>바로구매</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- tap 영역 -->
+      <section class="max-container test">
+        <div class="tab-menus">
+          <button class="tab-btn active" onclick="탭변경('상품상세',this)">상품상세</button>
+          <button class="tab-btn" onclick="탭변경('상품평',this)">상품평(<span id="product-count">0</span>)</button>
+          <button class="tab-btn" onclick="탭변경('상품문의',this)">상품문의</button>
+          <button class="tab-btn" onclick="탭변경('배송/교환/반품',this)">배송/교환/반품</button>
+        </div>
+        <div id="내용"></div>
+      </section>
+
+    </main>
+
+    <footer class="max-container">
+      ⓒ COMPANY.
+    </footer>
+
+  </div>
+
+
+  <script src="../details/details.js"></script>
+
+</body>
+</html>

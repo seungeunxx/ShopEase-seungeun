@@ -1,0 +1,96 @@
+
+/* width + padding = 총 너비가 됌 */
+/* 너비가 늘어남 */
+
+/* * 페이지 전체를 의미함 */
+/* 지정한 값이 늘어나면서 패딩이 아닌 */
+/* 지정한 값 안으로 패딩이 들어감 */
+*{
+  box-sizing: border-box;
+}
+
+/* 웹 기본 설정 초기화 */
+body,h1,h2,h3,h4,p,ul,span{
+  padding: 0;
+  margin: 0;
+}
+
+ul{
+  /* 점없애기 */
+  list-style: none;
+}
+
+header,main,footer{
+  text-align: center;
+}
+
+footer{
+  height: 300px;
+  padding: 30px;
+}
+
+.nav{
+  /* 가로방향 */
+  display: flex;
+  /* 가로정렬 */
+  justify-content: space-between;
+  
+  padding: 30px;
+}
+
+.nav ul{
+  display: flex;
+  gap: 30px;
+}
+
+/* 최대 너비 지정 */
+.max-container{
+  width: 1200px;
+  margin: 0 auto;
+}
+
+.main-banner{
+  width: 100%;
+}
+
+.main-banner img{
+  width: 100%;
+}
+
+
+.main-products{
+  padding: 20px;
+}
+
+.cards{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card{
+  width: 250px;
+  margin-top: 30px;
+}
+
+.card img{
+  width: 100%;
+}
+
+.card button{
+  width: 100%;
+
+  outline: none;
+
+  border: 1px solid olive;
+  border-radius: 10px;
+
+  padding: 10px 0;
+
+  font-size: 18px;
+  font-weight: bold;
+
+  background: none;
+
+  cursor: pointer;
+}
